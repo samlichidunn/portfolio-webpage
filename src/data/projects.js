@@ -8,7 +8,7 @@ export const projects = [
     skills: ['Python', 'Pygame', 'Object-oriented programming', 'Game development'],
     detail: 'Developed a 2D simulation of a veterinary clinic, incorporating interactive environments, characters, and gameplay systems. The project explores how real-world veterinary workflows can be translated into an interactive game experience.',
     icon: '✳',
-    featured: false
+    featured: true
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ export const projects = [
     skills: ['C++', 'Unreal Engine', 'Blueprints', 'Game development'],
     detail: 'Recreating the veterinary clinic simulation in Unreal Engine using C++ classes and Blueprints. Current development includes game-state management, patient data structures, appointment management, manager actors, and an in-game clock.',
     icon: '⌘',
-    featured: true
+    featured: false
   },
   {
     id: 3,
