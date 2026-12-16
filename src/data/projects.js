@@ -57,8 +57,9 @@ export const projects = [
 ];
 
 export const skillGroups = [
-  { title: 'Languages', items: ['Python', 'C', 'C++', 'JavaScript', 'HTML', 'CSS'] },
-  { title: 'Web & backend', items: ['React', 'Node.js', 'Express', 'MongoDB', 'REST APIs'] },
-  { title: 'Tools & platforms', items: ['Git & GitHub', 'VS Code', 'Visual Studio', 'PyCharm', 'Unreal Engine'] },
-  { title: 'Computer science', items: ['Data structures', 'Object-oriented programming', 'Algorithms', 'Memory management', 'Big-O analysis'] }
+  { title: 'Programming Languages', items: ['Python', 'C', 'C++', 'JavaScript'] },
+  { title: 'Web & Backend Technologies', items: ['HTML', 'CSS', 'RESTful APIs'] },
+  { title: 'Frameworks & Libraries', items: ['React', 'Node.js', 'Express.js', 'Mongoose', 'Pygame'] },
+  { title: 'Databases', items: ['MongoDB'] },
+  { title: 'Developer Tools', items: ['Git', 'GitHub', 'Visual Studio', 'VS Code'] }
 ];

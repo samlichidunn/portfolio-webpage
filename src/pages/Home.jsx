@@ -27,7 +27,7 @@ export default function Home() {
                         <div className="hero-text">
 
                             <p className="hero-label">
-                                COMPUTER SCIENCE STUDENT
+                                Computer Science Student
                             </p>
 
                             <h1>
@@ -37,9 +37,9 @@ export default function Home() {
                             </h1>
 
                             <p className="hero-description">
-                                Building interactive applications
-                                and game-inspired experiences
-                                through software development.
+                                Transitioning from veterinary medicine to software development, 
+                                with a background in Biology and an interest in building practical
+                                software applications. 
                             </p>
 
                             <div className="hero-buttons">
@@ -212,13 +212,11 @@ export default function Home() {
 
                 <div>
                     <p className="hero-label">
-                        HAVE A PROJECT IN MIND?
+                        HAVE A QUESTION?
                     </p>
 
                     <h2>
-                        LET'S BUILD
-                        <br />
-                        SOMETHING.
+                        Feel free to reach out.
                         <span className="accent-text"> //</span>
                     </h2>
                 </div>

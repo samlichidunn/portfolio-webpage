@@ -429,7 +429,7 @@ img {
     color: var(--text);
 
     font-family: var(--font-heading);
-    font-size: clamp(64px, 8vw, 100px);
+    font-size: clamp(56px, 6vw, 72px);
     font-weight: 700;
     line-height: 0.98;
     letter-spacing: -0.035em;
@@ -1036,29 +1036,58 @@ img {
 
 /* About story */
 
-.about-story {
-    max-width: 700px;
-}
+/* About Story Layout */
 
-.about-story > .eyebrow {
-    margin-bottom: 15px;
+.about-story {
+  display: flex;
+  flex-direction: column;
 }
 
 .about-story h2 {
-    margin-bottom: 25px;
-
-    font-family: var(--font-heading);
-    font-size: clamp(32px, 4vw, 43px);
-    font-weight: 600;
-    line-height: 1.2;
+  margin-bottom: 28px;
 }
 
-.about-story > p:not(.eyebrow) {
-    margin-bottom: 20px;
+/* Story Sections */
 
-    color: var(--text-muted);
-    font-size: 14px;
-    line-height: 2;
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 680px;
+}
+
+.about-content > div {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Section Labels */
+
+.about-content .section-label {
+  margin: 0;
+  color: var(--accent, #f47721);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+/* Story Paragraphs */
+
+.about-content p:not(.section-label) {
+  margin: 0;
+  color: var(--text-secondary, #aaa);
+  font-size: 16px;
+  line-height: 1.85;
+  max-width: 680px;
+}
+
+/* First Section Label */
+
+.about-story > .eyebrow {
+  margin-bottom: 12px;
 }
 
 /* Education card */
@@ -1123,7 +1152,7 @@ img {
 }
 
 .education-note {
-    display: inline-block;
+    display: block;
     margin-top: 6px;
 
     color: var(--text-muted);
@@ -1175,6 +1204,66 @@ img {
     margin-bottom: 18px;
 }
 
+
+/* About relevant coursework */
+
+.about-coursework {
+    margin-top: 80px;
+    padding-bottom: 60px;
+}
+
+.about-coursework .eyebrow {
+    margin-bottom: 12px;
+}
+
+.about-coursework h2 {
+    margin-bottom: 30px;
+}
+
+.coursework-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.coursework-item {
+    background: #1c1e21;
+    border: 1px solid #303236;
+    padding: 24px;
+    transition: border-color 0.2s ease;
+}
+
+.coursework-item:hover {
+    border-color: var(--accent, #f47721);
+}
+
+.coursework-item span {
+    display: block;
+    color: var(--accent, #f47721);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.coursework-item h3 {
+    font-size: 1.1rem;
+    margin: 0;
+    color: #eee8df;
+}
+
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 768px) {
+    .coursework-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-coursework {
+        margin-top: 50px;
+    }
+}
 
 /* =========================================
    FOOTER

@@ -8,29 +8,19 @@ export default function Contact() {
                 <section className="contact-intro">
 
                     <span className="section-label">
-                        GET IN TOUCH
+                        CONTACT
                     </span>
 
                     <h1>
-                        Good things start
-                        <br />
-                        with a <span>conversation.</span>
+                        Get in touch.
                     </h1>
 
                     <p>
                         I'm a Computer Science student at Oregon State
-                        University with a passion for building software
-                        and solving problems.
-
-                        I'm always interested in connecting with other
-                        developers, learning about opportunities, and
-                        sharing what I'm building.
+                        University. Feel free to reach out regarding my 
+                        projects, professional opportunities, or other
+                        inquiries.
                     </p>
-
-                    <div className="contact-note">
-                        <span>Currently learning.</span>
-                        <span>Always building.</span>
-                    </div>
 
                 </section>
 
@@ -39,7 +29,7 @@ export default function Contact() {
                 <section className="contact-links">
 
                     <span className="section-label">
-                        FIND ME ONLINE
+                        LINKS
                     </span>
 
                     <a
@@ -50,7 +40,7 @@ export default function Contact() {
                             <span className="contact-link-label">
                                 EMAIL
                             </span>
-                            <h3>Send me an email</h3>
+                            <h3>Email me</h3>
                         </div>
                         <span className="contact-arrow">↗</span>
                     </a>
@@ -66,7 +56,7 @@ export default function Contact() {
                             <span className="contact-link-label">
                                 GITHUB
                             </span>
-                            <h3>Explore my projects</h3>
+                            <h3>GitHub profile</h3>
                         </div>
                         <span className="contact-arrow">↗</span>
                     </a>
@@ -82,7 +72,7 @@ export default function Contact() {
                             <span className="contact-link-label">
                                 LINKEDIN
                             </span>
-                            <h3>Connect with me</h3>
+                            <h3>LinkedIn profile</h3>
                         </div>
                         <span className="contact-arrow">↗</span>
                     </a>
@@ -97,7 +87,7 @@ export default function Contact() {
                             <span className="contact-link-label">
                                 RESUME
                             </span>
-                            <h3>Download my resume</h3>
+                            <h3>Download resume</h3>
                         </div>
                         <span className="contact-arrow">↓</span>
                     </a>
