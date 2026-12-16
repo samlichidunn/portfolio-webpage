@@ -1264,8 +1264,10 @@ img {
 /* About relevant coursework */
 
 .about-coursework {
-    margin-top: 80px;
+    margin-top: 0;
+    padding-top: 65px;
     padding-bottom: 60px;
+    border-top: 1px solid var(--border);
 }
 
 .about-coursework .eyebrow {
