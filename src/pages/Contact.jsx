@@ -16,10 +16,9 @@ export default function Contact() {
                     </h1>
 
                     <p>
-                        I'm a Computer Science student at Oregon State
-                        University. Feel free to reach out regarding my 
-                        projects, professional opportunities, or other
-                        inquiries.
+                        Whether you have a question about my projects, 
+                        want to discuss an opportunity, or just want to 
+                        connect, I'd be happy to hear from you. 
                     </p>
 
                 </section>

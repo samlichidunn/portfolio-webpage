@@ -976,27 +976,57 @@ img {
     line-height: 1.9;
 }
 
+/* Main content layout */
+
 .detail-content {
     display: grid;
-    grid-template-columns: 1.4fr 0.6fr;
-    gap: 70px;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 60px;
+    align-items: start;
 
     padding-top: 55px;
 }
 
-.detail-content section h2 {
-    margin: 12px 0 18px;
+/* Project description sections */
+
+.detail-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.detail-section {
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--border);
+}
+
+.detail-section:last-child {
+    border-bottom: none;
+}
+
+.detail-section .eyebrow {
+    margin-bottom: 10px;
+}
+
+.detail-section h2 {
+    margin: 0 0 15px;
 
     font-family: var(--font-heading);
     font-size: 30px;
+    font-weight: 600;
 }
 
-.detail-content section > p:last-child {
+.detail-section > p:last-child {
     color: var(--text-muted);
     line-height: 1.9;
 }
 
+/* Technologies sidebar */
+
 .detail-content aside {
+    align-self: start;
+    height: fit-content;
+
     padding: 25px;
 
     background: var(--panel);
@@ -1008,10 +1038,13 @@ img {
 }
 
 .detail-content aside .tag-list {
-    margin-bottom: 25px;
+    margin-bottom: 0;
 }
 
+/* Optional project note */
+
 .detail-note {
+    margin-top: 25px;
     padding-top: 20px;
 
     border-top: 1px solid var(--border);

@@ -7,7 +7,7 @@ export default function About() {
       <div className="page-heading">
 
         <p className="eyebrow">
-          ABOUT
+          PROFILE
         </p>
 
         <h1>
@@ -29,13 +29,13 @@ export default function About() {
             Academic & Professional Background
           </h2>
 
-          <p className="eyebrow">
-            MY BACKGROUND
-          </p>
-
           <div className="about-content">
 
             <div className="about-intro">
+
+              <p className="section-label">
+                MY BACKGROUND
+              </p>
 
               <p>
                 I graduated from the University of Washington Bothell in 2021
@@ -161,7 +161,7 @@ export default function About() {
       <section className="about-coursework">
 
         <p className="eyebrow">
-          ACADEMIC COURSEWORK
+          SELECTED COURSES
         </p>
 
         <h2>
