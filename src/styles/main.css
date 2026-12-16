@@ -1054,6 +1054,29 @@ img {
     line-height: 1.8;
 }
 
+/* Source Code Access */
+
+.source-access {
+  margin-top: 60px;
+  padding: 32px 0;
+  border-top: 1px solid var(--border);
+}
+
+.source-access .eyebrow {
+  margin-bottom: 14px;
+  color: var(--accent);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.source-access > p:last-child {
+  margin: 0;
+  max-width: 650px;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
 
 /* =========================================
    ABOUT PAGE

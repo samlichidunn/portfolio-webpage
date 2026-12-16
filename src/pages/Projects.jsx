@@ -78,6 +78,19 @@ export function Projects() {
         Showing {visibleProjects.length} of {projects.length} projects
       </p>
 
+      <section className="source-access">
+
+        <p className="eyebrow">
+          SOURCE CODE ACCESS
+        </p>
+
+        <p>
+          Project repositories are currently private. Please reach out
+          if you'd like access to the source code.
+        </p>
+
+      </section>
+
     </main>
   );
 }
