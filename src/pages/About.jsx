@@ -137,7 +137,7 @@ export default function About() {
             <span className="timeline-dot"></span>
 
             <p className="education-date">
-              JUNE 2021
+              GRADUATED · JUNE 2021
             </p>
 
             <h3>

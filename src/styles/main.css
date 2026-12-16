@@ -602,14 +602,14 @@ img {
     display: inline-flex;
     align-items: center;
 
-    padding: 7px 12px;
+    padding: 9px 12px;
 
     color: var(--text-muted);
     background: #25272b;
     border: 1px solid var(--border);
 
     font-family: var(--font-mono);
-    font-size: 10px;
+    font-size: 12px;
     line-height: 1.5;
 
     transition: 0.2s ease;
@@ -678,19 +678,20 @@ img {
 }
 
 .project-status {
-    padding: 6px 10px;
+    padding: 7px 11px;
 
     border: 1px solid rgba(244, 119, 43, 0.4);
     color: var(--accent);
 
     font-family: var(--font-mono);
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
 .project-card .eyebrow {
     margin-bottom: 10px;
+    font-size: 14px;
 }
 
 .project-card h3 {
@@ -706,13 +707,18 @@ img {
     margin-bottom: 20px;
 
     color: var(--text-muted);
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.8;
 }
 
 .project-card .tag-list {
     margin-top: auto;
     margin-bottom: 20px;
+}
+
+.project-card .tag-list .tag {
+    font-size: 12px;
+    padding: 8px 12px;
 }
 
 .project-card .text-link {
@@ -783,14 +789,12 @@ img {
 }
 
 .skill-items span {
-    padding: 7px 11px;
-
+    padding: 9px 12px;
     color: var(--text-muted);
     background: #25272b;
     border: 1px solid #383a3e;
-
     font-family: var(--font-mono);
-    font-size: 10px;
+    font-size: 12px;
 }
 
 
@@ -875,15 +879,12 @@ img {
 }
 
 .filter-button {
-    padding: 10px 18px;
-
+    padding: 12px 22px;
     background: var(--panel);
     border: 1px solid var(--border);
-
     color: var(--text-muted);
     font-family: var(--font-mono);
-    font-size: 11px;
-
+    font-size: 13px;
     cursor: pointer;
     transition: 0.2s ease;
 }
@@ -914,7 +915,7 @@ img {
 
     color: var(--text-muted);
     font-family: var(--font-mono);
-    font-size: 11px;
+    font-size: 13px;
 }
 
 
@@ -1190,7 +1191,7 @@ img {
 
     color: var(--accent);
     font-family: var(--font-mono);
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 0.08em;
 }
 
@@ -1209,11 +1210,12 @@ img {
 
 .education-note {
     display: block;
-    margin-top: 6px;
+    margin-top: 8px;
 
     color: var(--text-muted);
     font-family: var(--font-mono);
-    font-size: 10px;
+    font-size: 12px;
+    line-height: 1.6;
 }
 
 /* About skills */
@@ -1336,7 +1338,7 @@ img {
 }
 
 .footer-inner {
-    min-height: 85px;
+    min-height: 95px;
 
     display: flex;
     align-items: center;
@@ -1345,7 +1347,7 @@ img {
 
     color: var(--text-muted);
     font-family: var(--font-mono);
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 0.04em;
 }
 
